@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Para ti, Mireya</title>
+</head>
+
+<body>
+    <div class="container" id="main-container">
+        <div class="Mainprompt">
+            <img class="image" src="catflower.jpg">
+            <h1 class="hh" id="name">Mireya, mi vida hermosa, preciosa!</h1>
+            <p class="pp" id="question">¿Quisieras ser mi San Valentin?</p>
+
+            <div class="buttons">
+                <button id="no-button" onclick="showMessage('No')">No</button>
+                <button onclick="showMessage('Yes')" id="yesButton">Yes</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="romanticMusic" src="corazon.mp3"></audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
